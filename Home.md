@@ -1,7 +1,7 @@
 # ❄️ ColdTrip (콜드트립) Wiki
 
 > **냉장 의약품 휴대 여행자를 위한 여행 동선 및 귀국일 콜드체인 안전 플래너**  
-> SSAFY 1학기 관통프로젝트 (EnjoyTrip 주제 확장 웹 서비스) · 2인 팀 · 개발 기간 8~10 작업일
+> SSAFY 1학기 관통프로젝트 (EnjoyTrip 주제 확장 웹 서비스) · 2인 팀
 
 ---
 
@@ -11,8 +11,8 @@
   기본 정보, 문제 정의(11시 vs 16시 딜레마), 서비스/포트폴리오 목적, 4단계 사용자 흐름, 핵심 기능 요약, 스코프 기준
 - **[02. 개발 협업 컨벤션](개발-협업-컨벤션)**  
   Git 브랜치 전략(`main`/`develop`/`feat/*`), 커밋/PR 컨벤션, Backend 코드 컨벤션 및 패키지 구조
-- **[03. 2인 팀 역할 분담 및 10일 작업 일정](역할-분담-및-일정)**  
-  5대 모듈, 팀원 A/B 상세 구현 목록(DB·API·Vue·JUnit 5), `ExternalDataPort` Day 1 계약, 10일 일정표, 스코프 가드
+- **[03. 역할 분담 및 개발 로드맵](역할-분담-및-일정)**  
+  5대 모듈, 심수민·장지형 상세 구현 목록(DB·API·Vue·JUnit 5), `ExternalDataPort` 초기 계약, 마일스톤(`M1`~`M4`) 로드맵, 스코프 가드
 
 ---
 
@@ -23,8 +23,8 @@
 | **프로젝트명** | ColdTrip (콜드트립) |
 | **지원 도시** | 후쿠오카(일본 · 핸드캐리 프리셋) / 부산(국내 · 한국관광공사 TourAPI 연동) |
 | **기술 스택** | Java, Spring Boot, MyBatis / Spring Data JPA, Spring AI, MySQL, Redis, Docker, Vue 3, Pinia, Tailwind CSS, JUnit 5 |
-| **팀원 A (심수민 · [@SWWWin](https://github.com/SWWWin))** | 여행 기본 도메인(`users`, `places`, `pickup_hubs`, `trip_plans`, `plan_stops`) · 외부 API 연동 + Redis 차등 TTL 캐싱(`24h`/`3h`/`1h`) + 장애 Fallback · `/login`, `/explore` |
-| **팀원 B (장지형 · [@medAndro](https://github.com/medAndro))** | 콜드체인·동선 4중 제약 판정 엔진 · `simulation_snapshots` 불변 스냅샷/`Stale` 감지/`@Version` 낙관적 락 · Spring AI 브리핑/RAG/Redis 중복호출 락 · `/simulator`, `/my-trips` |
+| **심수민 ([@SWWWin](https://github.com/SWWWin))** | 여행 기본 도메인(`users`, `places`, `pickup_hubs`, `trip_plans`, `plan_stops`) · 외부 API 연동 + Redis 차등 TTL 캐싱(`24h`/`3h`/`1h`) + 장애 Fallback · `/login`, `/explore` |
+| **장지형 ([@medAndro](https://github.com/medAndro))** | 콜드체인·동선 4중 제약 판정 엔진 · `simulation_snapshots` 불변 스냅샷/`Stale` 감지/`@Version` 낙관적 락 · Spring AI 브리핑/RAG/Redis 중복호출 락 · `/simulator`, `/my-trips` |
 
 ---
 
