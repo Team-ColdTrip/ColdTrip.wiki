@@ -10,7 +10,7 @@
 ---
 
 #### 🔗 Repository
-* [Code](https://github.com/medAndro/ColdTrip)
-* [Issues](https://github.com/medAndro/ColdTrip/issues)
-* [Pull Requests](https://github.com/medAndro/ColdTrip/pulls)
-* [Milestones](https://github.com/medAndro/ColdTrip/milestones)
+* [Code](https://github.com/Team-ColdTrip/ColdTrip)
+* [Issues](https://github.com/Team-ColdTrip/ColdTrip/issues)
+* [Pull Requests](https://github.com/Team-ColdTrip/ColdTrip/pulls)
+* [Milestones](https://github.com/Team-ColdTrip/ColdTrip/milestones)

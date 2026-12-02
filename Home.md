@@ -34,7 +34,7 @@
 
 ## 🔗 바로가기
 
-- [저장소 메인 (README)](https://github.com/medAndro/ColdTrip)
-- [이슈 목록 (Issues)](https://github.com/medAndro/ColdTrip/issues)
-- [Pull Requests](https://github.com/medAndro/ColdTrip/pulls)
-- [마일스톤 (Milestones)](https://github.com/medAndro/ColdTrip/milestones)
+- [저장소 메인 (README)](https://github.com/Team-ColdTrip/ColdTrip)
+- [이슈 목록 (Issues)](https://github.com/Team-ColdTrip/ColdTrip/issues)
+- [Pull Requests](https://github.com/Team-ColdTrip/ColdTrip/pulls)
+- [마일스톤 (Milestones)](https://github.com/Team-ColdTrip/ColdTrip/milestones)
