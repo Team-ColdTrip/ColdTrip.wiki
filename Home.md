@@ -13,6 +13,8 @@
   Git 브랜치 전략(`main`/`develop`/`feat/*`), 커밋/PR 컨벤션, Backend 코드 컨벤션 및 패키지 구조
 - **[03. 역할 분담 및 개발 로드맵](역할-분담-및-일정)**  
   5대 모듈, 심수민·장지형 상세 구현 목록(DB·API·Vue·JUnit 5), `ExternalDataPort` 초기 계약, 마일스톤(`M1`~`M4`) 로드맵, 스코프 가드
+- **[04. 기술 스택 선정 근거 및 개발 환경 가이드](기술-스택-및-아키텍처)**  
+  코어 스택 선정 이유, 팀 합의 선택지(JPA/MyBatis · JWT/Session · Leaflet · RAG), Docker 로컬·우분투 서버 배포 전략
 
 ---
 
