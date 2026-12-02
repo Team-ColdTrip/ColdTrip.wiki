@@ -1,0 +1,14 @@
+### ❄️ ColdTrip Wiki
+
+* **[🏠 Home](Home)**
+* **[01. 프로젝트 개요 및 기획 배경](프로젝트-개요)**
+* **[02. 개발 협업 컨벤션](개발-협업-컨벤션)**
+* **[03. 역할 분담 및 10일 일정](역할-분담-및-일정)**
+
+---
+
+#### 🔗 Repository
+* [Code](https://github.com/medAndro/ColdTrip)
+* [Issues](https://github.com/medAndro/ColdTrip/issues)
+* [Pull Requests](https://github.com/medAndro/ColdTrip/pulls)
+* [Milestones](https://github.com/medAndro/ColdTrip/milestones)
