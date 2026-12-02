@@ -24,7 +24,7 @@
 | **지원 도시** | 후쿠오카(일본 · 핸드캐리 프리셋) / 부산(국내 · 한국관광공사 TourAPI 연동) |
 | **기술 스택** | Java, Spring Boot, MyBatis / Spring Data JPA, Spring AI, MySQL, Redis, Docker, Vue 3, Pinia, Tailwind CSS, JUnit 5 |
 | **팀원 A (심수민 · [@SWWWin](https://github.com/SWWWin))** | 여행 기본 도메인(`users`, `places`, `pickup_hubs`, `trip_plans`, `plan_stops`) · 외부 API 연동 + Redis 차등 TTL 캐싱(`24h`/`3h`/`1h`) + 장애 Fallback · `/login`, `/explore` |
-| **팀원 B ([@medAndro](https://github.com/medAndro))** | 콜드체인·동선 4중 제약 판정 엔진 · `simulation_snapshots` 불변 스냅샷/`Stale` 감지/`@Version` 낙관적 락 · Spring AI 브리핑/RAG/Redis 중복호출 락 · `/simulator`, `/my-trips` |
+| **팀원 B (장지형 · [@medAndro](https://github.com/medAndro))** | 콜드체인·동선 4중 제약 판정 엔진 · `simulation_snapshots` 불변 스냅샷/`Stale` 감지/`@Version` 낙관적 락 · Spring AI 브리핑/RAG/Redis 중복호출 락 · `/simulator`, `/my-trips` |
 
 ---
 
