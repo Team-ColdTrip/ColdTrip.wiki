@@ -26,7 +26,7 @@
 | --- | --- |
 | **프로젝트명** | ColdTrip (콜드트립) |
 | **지원 도시** | 후쿠오카(일본 · 핸드캐리 프리셋) / 부산(국내 · 한국관광공사 TourAPI 연동) |
-| **기술 스택** | Java 21 LTS, Spring Boot 4.2.0, Maven, MyBatis 4.1.0, Spring AI 2.1.0 (`SimpleVectorStore` · OpenAI 호환), JWT, MySQL 8.0, Redis 7, Docker, Node 24 LTS, Vue 3.5 (JS), Pinia, Tailwind CSS, JUnit 5 |
+| **기술 스택** | Java 21 LTS, Spring Boot 4.2.0, Gradle, MyBatis 4.1.0, Spring AI 2.1.0 (`SimpleVectorStore` · OpenAI 호환), JWT, MySQL 8.0, Redis 7, Docker, Node 24 LTS, Vue 3.5 (JS), Pinia, Tailwind CSS, JUnit 5 |
 | **심수민 ([@SWWWin](https://github.com/SWWWin))** | 여행 기본 도메인(`users`, `places`, `pickup_hubs`, `trip_plans`, `plan_stops`) · JWT 인증 · 외부 API 연동 + Redis 차등 TTL 캐싱(`24h`/`3h`/`1h`) + 장애 Fallback · `/login`, `/explore` |
 | **장지형 ([@medAndro](https://github.com/medAndro))** | 콜드체인·동선 4중 제약 판정 엔진 · `simulation_snapshots` 불변 스냅샷/`Stale` 감지/`version` 낙관적 락 · Spring AI 브리핑/RAG/Redis 중복호출 락 · `/simulator`, `/my-trips` |
 
